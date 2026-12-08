@@ -1,8 +1,5 @@
 # Multi-Lingual Cyberbullying Detection Framework
 
-\<p align="center">   \<b>A Privacy-Preserving Cyberbullying Detection Framework Using Federated Learning and Blockchain\</b> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python](https://img.shields.io/badge/Python-3.x-blue?logo=python)" />   \<img src="[https://img.shields.io/badge/Deep%20Learning-PyTorch-red?logo=pytorch](https://img.shields.io/badge/Deep%20Learning-PyTorch-red?logo=pytorch)" />   \<img src="[https://img.shields.io/badge/NLP-Multilingual-green](https://img.shields.io/badge/NLP-Multilingual-green)" />   \<img src="[https://img.shields.io/badge/Federated%20Learning-Privacy%20Preserving-orange](https://img.shields.io/badge/Federated%20Learning-Privacy%20Preserving-orange)" />   \<img src="[https://img.shields.io/badge/Blockchain-Integrated-purple](https://img.shields.io/badge/Blockchain-Integrated-purple)" /> \</p>
 
 ## 📌 Overview
 
